@@ -1,1 +1,1 @@
-https://github.com/renu0627/rg-pagination-lib/blob/master/src/assets/rg-pagination.png
+![](https://github.com/renu0627/rg-pagination-lib/blob/master/src/assets/rg-pagination.png)
